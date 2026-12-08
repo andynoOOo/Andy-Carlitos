@@ -1,0 +1,4 @@
+titulo,marca,categoria,condicion,modalidad,precio_retail,precio_inicial,incremento_minimo,precio_reserva,precio_compra_inmediata,duracion_horas,ubicacion,peso_kg,origen_inventario,descripcion
+"MacBook Air 15 M3 16GB/512GB (Lote Demo)",Apple,"celulares-pc","Caja abierta",tradicional,1499,780,25,,,24,"Quito, EC",2.1,"Excedente de temporada","Equipo revisado en laboratorio autorizado. Embalaje original abierto, 0 ciclos de batería."
+"Pallet 25 Unidades Electrodomésticos Cocina (Lote Demo)","Oster / Ninja","lotes-pallets","Devolución inspeccionada",reserva,2950,950,50,1350,,48,"Guayaquil, EC",68.0,"Devoluciones clasificadas","Pallet inspeccionado grado A/B con manifiesto detallado e informe técnico."
+"Taladro Inalámbrico Makita 18V Brushless Kit (Lote Demo)",Makita,"herramientas",Nuevo,buy_now,389,180,15,,275,12,"Cuenca, EC",4.2,"Liquidación corporativa","Producto nuevo sellado de fábrica procedente de sobrestock de distribuidor autorizado."

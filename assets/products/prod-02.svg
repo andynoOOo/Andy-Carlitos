@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <linearGradient id="bg_2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0B1020"/><stop offset="100%" stop-color="#1A2238"/></linearGradient>
+    <radialGradient id="gl_2" cx="50%" cy="46%" r="48%"><stop offset="0%" stop-color="#3B82F6" stop-opacity="0.25"/><stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/></radialGradient>
+    <filter id="sh_2" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#000" flood-opacity="0.38"/></filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg_2)"/>
+  <rect width="800" height="560" fill="url(#gl_2)"/>
+  <g opacity="0.06" stroke="#FFF" stroke-width="1"><line x1="0" y1="440" x2="800" y2="440"/><line x1="0" y1="485" x2="800" y2="485"/><line x1="200" y1="440" x2="120" y2="560"/><line x1="400" y1="440" x2="400" y2="560"/><line x1="600" y1="440" x2="680" y2="560"/></g>
+  <ellipse cx="400" cy="432" rx="220" ry="20" fill="#000" opacity="0.32"/>
+  <g filter="url(#sh_2)"><rect x="165" y="110" width="410" height="240" rx="8" fill="#18181B" stroke="#3F3F46" stroke-width="4"/><rect x="175" y="120" width="390" height="220" rx="3" fill="#090D16"/><circle cx="310" cy="230" r="78" fill="#3B82F6" opacity="0.55"/><circle cx="425" cy="210" r="65" fill="#F97316" opacity="0.55"/><rect x="350" y="350" width="40" height="36" fill="#27272A"/><rect x="295" y="384" width="150" height="10" rx="5" fill="#3F3F46"/><path d="M595 215 Q615 205 635 215 L645 395 L585 395 Z" fill="#F8FAFC"/><rect x="606" y="220" width="18" height="170" rx="4" fill="#0F172A"/></g>
+  <text x="36" y="48" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="800" letter-spacing="3" fill="#FFF" opacity="0.55">SONY</text>
+  <rect x="36" y="492" width="245" height="34" rx="17" fill="#000" fill-opacity="0.48" stroke="#FFF" stroke-opacity="0.16"/>
+  <circle cx="56" cy="509" r="5" fill="#3B82F6"/>
+  <text x="72" y="514" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="600" fill="#FFF" opacity="0.92">65&quot; 4K OLED + PS5 BUNDLE</text>
+  <text x="764" y="514" text-anchor="end" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600" fill="#FFF" opacity="0.55">Sony OLED 65 + PS5</text>
+</svg>

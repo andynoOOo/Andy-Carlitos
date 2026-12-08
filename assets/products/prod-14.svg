@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <linearGradient id="bg_14" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1C1917"/><stop offset="100%" stop-color="#292524"/></linearGradient>
+    <radialGradient id="gl_14" cx="50%" cy="46%" r="48%"><stop offset="0%" stop-color="#F59E0B" stop-opacity="0.25"/><stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/></radialGradient>
+    <filter id="sh_14" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#000" flood-opacity="0.38"/></filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg_14)"/>
+  <rect width="800" height="560" fill="url(#gl_14)"/>
+  <g opacity="0.06" stroke="#FFF" stroke-width="1"><line x1="0" y1="440" x2="800" y2="440"/><line x1="0" y1="485" x2="800" y2="485"/><line x1="200" y1="440" x2="120" y2="560"/><line x1="400" y1="440" x2="400" y2="560"/><line x1="600" y1="440" x2="680" y2="560"/></g>
+  <ellipse cx="400" cy="432" rx="220" ry="20" fill="#000" opacity="0.32"/>
+  <g filter="url(#sh_14)"><rect x="250" y="355" width="76" height="52" rx="6" fill="#E7E5E4"/><path d="M288 355 Q288 120 475 150" fill="none" stroke="#F59E0B" stroke-width="10" stroke-linecap="round"/><path d="M430 155 A52 52 0 0 1 530 155 Z" fill="#F59E0B"/><ellipse cx="485" cy="360" rx="34" ry="48" fill="#D6D3D1"/><ellipse cx="552" cy="375" rx="26" ry="34" fill="#78716C"/></g>
+  <text x="36" y="48" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="800" letter-spacing="3" fill="#FFF" opacity="0.55">CRATE & BARREL</text>
+  <rect x="36" y="492" width="245" height="34" rx="17" fill="#000" fill-opacity="0.48" stroke="#FFF" stroke-opacity="0.16"/>
+  <circle cx="56" cy="509" r="5" fill="#F59E0B"/>
+  <text x="72" y="514" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="600" fill="#FFF" opacity="0.92">MÁRMOL + SET 8 PIEZAS</text>
+  <text x="764" y="514" text-anchor="end" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600" fill="#FFF" opacity="0.55">Lámpara Arco + Deco</text>
+</svg>

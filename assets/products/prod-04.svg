@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <linearGradient id="bg_4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#14110F"/><stop offset="100%" stop-color="#2B2118"/></linearGradient>
+    <radialGradient id="gl_4" cx="50%" cy="46%" r="48%"><stop offset="0%" stop-color="#FF5A1F" stop-opacity="0.25"/><stop offset="100%" stop-color="#FF5A1F" stop-opacity="0"/></radialGradient>
+    <filter id="sh_4" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#000" flood-opacity="0.38"/></filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg_4)"/>
+  <rect width="800" height="560" fill="url(#gl_4)"/>
+  <g opacity="0.06" stroke="#FFF" stroke-width="1"><line x1="0" y1="440" x2="800" y2="440"/><line x1="0" y1="485" x2="800" y2="485"/><line x1="200" y1="440" x2="120" y2="560"/><line x1="400" y1="440" x2="400" y2="560"/><line x1="600" y1="440" x2="680" y2="560"/></g>
+  <ellipse cx="400" cy="432" rx="220" ry="20" fill="#000" opacity="0.32"/>
+  <g filter="url(#sh_4)"><rect x="190" y="375" width="420" height="18" rx="3" fill="#B45309"/><rect x="190" y="405" width="420" height="14" rx="3" fill="#92400E"/><rect x="210" y="255" width="185" height="120" rx="6" fill="#D97706" stroke="#92400E" stroke-width="3"/><rect x="400" y="255" width="190" height="120" rx="6" fill="#B45309" stroke="#78350F" stroke-width="3"/><rect x="235" y="150" width="150" height="105" rx="6" fill="#F59E0B" stroke="#B45309" stroke-width="3"/><rect x="390" y="165" width="175" height="90" rx="6" fill="#D97706" stroke="#92400E" stroke-width="3"/><rect x="310" y="98" width="135" height="67" rx="6" fill="#FBBF24" stroke="#B45309" stroke-width="3"/><text x="400" y="330" text-anchor="middle" font-family="Inter,sans-serif" font-size="16" font-weight="800" fill="#1C1917">42 UNIDADES VERIFICADAS</text></g>
+  <text x="36" y="48" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="800" letter-spacing="3" fill="#FFF" opacity="0.55">AMAZON DEMO</text>
+  <rect x="36" y="492" width="245" height="34" rx="17" fill="#000" fill-opacity="0.48" stroke="#FFF" stroke-opacity="0.16"/>
+  <circle cx="56" cy="509" r="5" fill="#FF5A1F"/>
+  <text x="72" y="514" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="600" fill="#FFF" opacity="0.92">PALLET B2B · 42 UNIDADES</text>
+  <text x="764" y="514" text-anchor="end" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600" fill="#FFF" opacity="0.55">Pallet Electrónica x42</text>
+</svg>

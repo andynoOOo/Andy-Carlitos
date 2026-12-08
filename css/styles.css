@@ -1,0 +1,24 @@
+:root { --brand-orange: #FF5A1F; --brand-amber: #F59E0B; }
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(113,113,122,0.35); border-radius: 9999px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(255,90,31,0.65); }
+.glass-nav { background: rgba(255,255,255,0.9); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+.dark .glass-nav { background: rgba(10,10,11,0.9); }
+.auction-card { transition: transform 220ms cubic-bezier(0.22,1,0.36,1), box-shadow 220ms ease, border-color 220ms ease; }
+.auction-card:hover { transform: translateY(-4px); }
+@keyframes bidFlash { 0% { background-color: rgba(255,90,31,0.35); transform: scale(1.02); } 100% { background-color: transparent; transform: scale(1); } }
+.bid-flash { animation: bidFlash 900ms ease-out; }
+@keyframes snipePulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(245,158,11,0.55); } 50% { box-shadow: 0 0 0 8px rgba(245,158,11,0); } }
+.snipe-pulse { animation: snipePulse 1.6s infinite; }
+@keyframes toastIn { from { opacity: 0; transform: translateY(14px) scale(0.96); } to { opacity: 1; transform: translateY(0) scale(1); } }
+.toast-enter { animation: toastIn 260ms cubic-bezier(0.22,1,0.36,1) forwards; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+.hero-mesh {
+  background-image:
+    radial-gradient(at 15% 20%, rgba(255,90,31,0.22) 0px, transparent 50%),
+    radial-gradient(at 88% 15%, rgba(245,158,11,0.16) 0px, transparent 45%),
+    radial-gradient(at 60% 90%, rgba(255,90,31,0.12) 0px, transparent 50%);
+}
+.tabular-nums { font-variant-numeric: tabular-nums; }

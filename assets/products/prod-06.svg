@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <linearGradient id="bg_6" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#17140C"/><stop offset="100%" stop-color="#29220F"/></linearGradient>
+    <radialGradient id="gl_6" cx="50%" cy="46%" r="48%"><stop offset="0%" stop-color="#FACC15" stop-opacity="0.25"/><stop offset="100%" stop-color="#FACC15" stop-opacity="0"/></radialGradient>
+    <filter id="sh_6" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#000" flood-opacity="0.38"/></filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg_6)"/>
+  <rect width="800" height="560" fill="url(#gl_6)"/>
+  <g opacity="0.06" stroke="#FFF" stroke-width="1"><line x1="0" y1="440" x2="800" y2="440"/><line x1="0" y1="485" x2="800" y2="485"/><line x1="200" y1="440" x2="120" y2="560"/><line x1="400" y1="440" x2="400" y2="560"/><line x1="600" y1="440" x2="680" y2="560"/></g>
+  <ellipse cx="400" cy="432" rx="220" ry="20" fill="#000" opacity="0.32"/>
+  <g filter="url(#sh_6)"><rect x="260" y="160" width="230" height="86" rx="16" fill="#FACC15" stroke="#18181B" stroke-width="5"/><rect x="485" y="176" width="68" height="54" rx="8" fill="#18181B"/><rect x="550" y="196" width="52" height="14" rx="4" fill="#9CA3AF"/><rect x="295" y="182" width="120" height="42" rx="8" fill="#18181B"/><text x="355" y="209" text-anchor="middle" font-family="Inter,sans-serif" font-size="20" font-weight="900" fill="#FACC15">DEWALT</text><path d="M325 246 L380 246 L360 352 L305 352 Z" fill="#18181B"/><rect x="275" y="346" width="125" height="56" rx="10" fill="#FACC15" stroke="#18181B" stroke-width="4"/></g>
+  <text x="36" y="48" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="800" letter-spacing="3" fill="#FFF" opacity="0.55">DEWALT</text>
+  <rect x="36" y="492" width="245" height="34" rx="17" fill="#000" fill-opacity="0.48" stroke="#FFF" stroke-opacity="0.16"/>
+  <circle cx="56" cy="509" r="5" fill="#FACC15"/>
+  <text x="72" y="514" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="600" fill="#FFF" opacity="0.92">20V MAX XR · KIT 6 PZAS</text>
+  <text x="764" y="514" text-anchor="end" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600" fill="#FFF" opacity="0.55">DeWalt 20V XR Kit</text>
+</svg>
